@@ -1,3 +1,4 @@
+import pytest
 from streamlit.testing.v1 import AppTest
 
 
@@ -37,11 +38,20 @@ def test_bad_link_falls_back_to_latest_race():
 
 
 def test_future_race_shows_when_prediction_appears():
+    # Pick a race that's genuinely still to come: a hard-coded round stops being in the
+    # future once it's raced, and a failing test blocks the Action's data commits
+    from src.predict import get_available_races, get_calendar
+    calendar = get_calendar(2026)
+    future = calendar[~calendar["Round"].isin(get_available_races(2026)["Round"])]
+    if future.empty:
+        pytest.skip("season finished: no race left without qualifying data")
+    round_number = int(future["Round"].iloc[0])
+
     at = AppTest.from_file("app.py", default_timeout=60)
-    at.query_params.update(season="2026", round="23")  # Abu Dhabi: on the calendar, not yet run
+    at.query_params.update(season="2026", round=str(round_number))
     at.run()
     assert not at.exception
-    assert selected(at)[:2] == (2026, "R23")
+    assert selected(at)[:2] == (2026, f"R{round_number:02d}")
     page = " ".join(m.value for m in at.markdown)
     assert "Prediction not available yet" in page
     assert "after qualifying on" in page

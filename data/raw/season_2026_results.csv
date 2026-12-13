@@ -461,3 +461,47 @@ DriverNumber,BroadcastName,Abbreviation,DriverId,TeamName,TeamColor,TeamId,First
 41,,LIN,arvid_lindblad,RB F1 Team,,rb,Arvid,Lindblad,Arvid Lindblad,,,20.0,R,5.0,,,,,Retired,0.0,19.0,2026,21,Las Vegas Grand Prix,2026-11-21,Las Vegas
 11,,PER,perez,Cadillac F1 Team,,cadillac,Sergio,Pérez,Sergio Pérez,,,21.0,R,16.0,,,,,Retired,0.0,17.0,2026,21,Las Vegas Grand Prix,2026-11-21,Las Vegas
 23,,ALB,albon,Williams,,williams,Alexander,Albon,Alexander Albon,,,22.0,W,14.0,,,,,Did not start,0.0,0.0,2026,21,Las Vegas Grand Prix,2026-11-21,Las Vegas
+12,,ANT,antonelli,Mercedes,,mercedes,Andrea Kimi,Antonelli,Andrea Kimi Antonelli,,,1.0,1,2.0,,,,0 days 01:23:58.209000,Finished,25.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+63,,RUS,russell,Mercedes,,mercedes,George,Russell,George Russell,,,2.0,2,1.0,,,,0 days 00:00:31.476000,Finished,18.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+81,,PIA,piastri,McLaren,,mclaren,Oscar,Piastri,Oscar Piastri,,,3.0,3,4.0,,,,0 days 00:00:33.017000,Finished,15.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+3,,VER,max_verstappen,Red Bull,,red_bull,Max,Verstappen,Max Verstappen,,,4.0,4,6.0,,,,0 days 00:00:34.254000,Finished,12.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+1,,NOR,norris,McLaren,,mclaren,Lando,Norris,Lando Norris,,,5.0,5,3.0,,,,0 days 00:00:39.131000,Finished,10.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+44,,HAM,hamilton,Ferrari,,ferrari,Lewis,Hamilton,Lewis Hamilton,,,6.0,6,9.0,,,,0 days 00:00:57.518000,Finished,8.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+16,,LEC,leclerc,Ferrari,,ferrari,Charles,Leclerc,Charles Leclerc,,,7.0,7,7.0,,,,0 days 00:00:58.001000,Finished,6.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+6,,HAD,hadjar,Red Bull,,red_bull,Isack,Hadjar,Isack Hadjar,,,8.0,8,5.0,,,,0 days 00:00:59.323000,Finished,4.0,57.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+30,,LAW,lawson,RB F1 Team,,rb,Liam,Lawson,Liam Lawson,,,9.0,9,10.0,,,,0 days 00:00:22.479000,Lapped,2.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+5,,BOR,bortoleto,Audi,,audi,Gabriel,Bortoleto,Gabriel Bortoleto,,,10.0,10,13.0,,,,0 days 00:00:27.015000,Lapped,1.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+87,,BEA,bearman,Haas F1 Team,,haas,Oliver,Bearman,Oliver Bearman,,,11.0,11,11.0,,,,0 days 00:00:29.410000,Lapped,0.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+27,,HUL,hulkenberg,Audi,,audi,Nico,Hülkenberg,Nico Hülkenberg,,,12.0,12,15.0,,,,0 days 00:00:36.611000,Lapped,0.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+43,,COL,colapinto,Alpine F1 Team,,alpine,Franco,Colapinto,Franco Colapinto,,,13.0,13,14.0,,,,0 days 00:00:45.128000,Lapped,0.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+10,,GAS,gasly,Alpine F1 Team,,alpine,Pierre,Gasly,Pierre Gasly,,,14.0,14,12.0,,,,0 days 00:00:46.003000,Lapped,0.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+55,,SAI,sainz,Williams,,williams,Carlos,Sainz,Carlos Sainz,,,15.0,15,16.0,,,,0 days 00:01:18.293000,Lapped,0.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+51,,CAM,rafael_camara,Haas F1 Team,,haas,Rafael,Camara,Rafael Camara,,,16.0,16,18.0,,,,0 days 00:01:35.662000,Lapped,0.0,56.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+23,,ALB,albon,Williams,,williams,Alexander,Albon,Alexander Albon,,,17.0,17,17.0,,,,0 days 00:00:16.844000,Lapped,0.0,55.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+11,,PER,perez,Cadillac F1 Team,,cadillac,Sergio,Pérez,Sergio Pérez,,,18.0,18,22.0,,,,0 days 00:01:09.861000,Lapped,0.0,55.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+77,,BOT,bottas,Cadillac F1 Team,,cadillac,Valtteri,Bottas,Valtteri Bottas,,,19.0,19,21.0,,,,0 days 00:00:16.321000,Lapped,0.0,54.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+14,,ALO,alonso,Aston Martin,,aston_martin,Fernando,Alonso,Fernando Alonso,,,20.0,R,19.0,,,,,Retired,0.0,34.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+18,,STR,stroll,Aston Martin,,aston_martin,Lance,Stroll,Lance Stroll,,,21.0,R,20.0,,,,,Retired,0.0,25.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+41,,LIN,arvid_lindblad,RB F1 Team,,rb,Arvid,Lindblad,Arvid Lindblad,,,22.0,R,8.0,,,,,Retired,0.0,12.0,2026,22,Qatar Grand Prix,2026-11-29,Lusail
+3,,VER,max_verstappen,Red Bull,,red_bull,Max,Verstappen,Max Verstappen,,,1.0,1,4.0,,,,0 days 01:27:36.635000,Finished,25.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+81,,PIA,piastri,McLaren,,mclaren,Oscar,Piastri,Oscar Piastri,,,2.0,2,5.0,,,,0 days 00:00:01.672000,Finished,18.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+12,,ANT,antonelli,Mercedes,,mercedes,Andrea Kimi,Antonelli,Andrea Kimi Antonelli,,,3.0,3,2.0,,,,0 days 00:00:02.315000,Finished,15.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+63,,RUS,russell,Mercedes,,mercedes,George,Russell,George Russell,,,4.0,4,3.0,,,,0 days 00:00:09.533000,Finished,12.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+1,,NOR,norris,McLaren,,mclaren,Lando,Norris,Lando Norris,,,5.0,5,7.0,,,,0 days 00:00:13.790000,Finished,10.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+44,,HAM,hamilton,Ferrari,,ferrari,Lewis,Hamilton,Lewis Hamilton,,,6.0,6,6.0,,,,0 days 00:00:15.802000,Finished,8.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+16,,LEC,leclerc,Ferrari,,ferrari,Charles,Leclerc,Charles Leclerc,,,7.0,7,8.0,,,,0 days 00:00:17.050000,Finished,6.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+6,,HAD,hadjar,Red Bull,,red_bull,Isack,Hadjar,Isack Hadjar,,,8.0,8,1.0,,,,0 days 00:00:23.772000,Finished,4.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+10,,GAS,gasly,Alpine F1 Team,,alpine,Pierre,Gasly,Pierre Gasly,,,9.0,9,11.0,,,,0 days 00:01:14.443000,Finished,2.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+87,,BEA,bearman,Haas F1 Team,,haas,Oliver,Bearman,Oliver Bearman,,,10.0,10,14.0,,,,0 days 00:01:23.174000,Finished,1.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+43,,COL,colapinto,Alpine F1 Team,,alpine,Franco,Colapinto,Franco Colapinto,,,11.0,11,13.0,,,,0 days 00:01:25.366000,Finished,0.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+27,,HUL,hulkenberg,Audi,,audi,Nico,Hülkenberg,Nico Hülkenberg,,,12.0,12,12.0,,,,0 days 00:01:26.310000,Finished,0.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+30,,LAW,lawson,RB F1 Team,,rb,Liam,Lawson,Liam Lawson,,,13.0,13,10.0,,,,0 days 00:01:26.852000,Finished,0.0,58.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+55,,SAI,sainz,Williams,,williams,Carlos,Sainz,Carlos Sainz,,,14.0,14,15.0,,,,0 days 00:00:25.512000,Lapped,0.0,57.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+51,,CAM,rafael_camara,Haas F1 Team,,haas,Rafael,Camara,Rafael Camara,,,15.0,15,18.0,,,,0 days 00:00:27.573000,Lapped,0.0,57.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+14,,ALO,alonso,Aston Martin,,aston_martin,Fernando,Alonso,Fernando Alonso,,,16.0,16,19.0,,,,0 days 00:00:28.556000,Lapped,0.0,57.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+23,,ALB,albon,Williams,,williams,Alexander,Albon,Alexander Albon,,,17.0,17,17.0,,,,0 days 00:00:29.295000,Lapped,0.0,57.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+18,,STR,stroll,Aston Martin,,aston_martin,Lance,Stroll,Lance Stroll,,,18.0,18,20.0,,,,0 days 00:00:47.508000,Lapped,0.0,57.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+11,,PER,perez,Cadillac F1 Team,,cadillac,Sergio,Pérez,Sergio Pérez,,,19.0,19,22.0,,,,0 days 00:00:11.733000,Lapped,0.0,56.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+5,,BOR,bortoleto,Audi,,audi,Gabriel,Bortoleto,Gabriel Bortoleto,,,20.0,R,16.0,,,,,Retired,0.0,36.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+77,,BOT,bottas,Cadillac F1 Team,,cadillac,Valtteri,Bottas,Valtteri Bottas,,,21.0,R,21.0,,,,,Retired,0.0,23.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina
+41,,LIN,arvid_lindblad,RB F1 Team,,rb,Arvid,Lindblad,Arvid Lindblad,,,22.0,R,9.0,,,,,Retired,0.0,0.0,2026,23,Abu Dhabi Grand Prix,2026-12-06,Yas Marina

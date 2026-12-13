@@ -35,14 +35,14 @@ For each driver and race, the model predicts a finishing position; the lowest pr
 | RMSE (positions) | 4.69 | **4.25** |
 | Winner in predicted top 3 | 95.8% | 91.7% (22/24) |
 | Exact winner | 66.7% | 50.0% |
-| **2026 so far** (rounds 1–16, new regulations) | | |
-| RMSE (positions) | 5.14 | **4.77** |
-| Winner in predicted top 3 | 93.8% | 87.5% (14/16) |
-| Exact winner | 68.8% | 68.8% |
+| **2026 season** (23 races, new regulations) | | |
+| RMSE (positions) | 4.82 | **4.43** |
+| Winner in predicted top 3 | 87.0% | 87.0% (20/23) |
+| Exact winner | 60.9% | 60.9% (14/23) |
 
-The model's edge is ranking the whole grid: it beats the pole baseline on RMSE by 0.44 positions in 2025 and 0.36 in 2026. Picking the pole-sitter is better at naming the exact winner, but it says nothing about the other 19–21 drivers.
+The model's edge is ranking the whole grid: it beats the pole baseline on RMSE by 0.44 positions in 2025 and 0.39 in 2026. On naming the exact winner, picking the pole-sitter did better in 2025 and the two tied in 2026, but the pole-sitter says nothing about the other 19–21 drivers.
 
-*2026 figures as of round 16 (Bahrain, 4 Oct 2026). The season updates automatically; the [dashboard](https://f1-race-predictor-orp.streamlit.app/) sidebar always shows the current numbers.*
+*2026 figures cover the full season, every race predicted live after qualifying.*
 
 > **Correction (Sept 2026):** earlier versions of this README reported 100% top-3 accuracy. That figure was inflated by a leak in `TeamFormLast3`: team form was computed over the team's previous *rows*, and with two cars per race the second driver's feature included their teammate's result from the same race. Team form is now aggregated per race before the rolling window, a regression test guards it, and all numbers above are from the corrected pipeline.
 
@@ -52,7 +52,7 @@ The model's edge is ranking the whole grid: it beats the pole baseline on RMSE b
 
 - **Practice-pace features** (long-run pace from Friday practice) for an earlier, pre-qualifying prediction. Blocked for now: fastf1 3.7 can't parse 2026 car telemetry.
 - **Use the official starting grid** once it's published. The model currently assumes grid = qualifying order, so it misses late grid penalties (Hadjar at Bahrain 2026).
-- **Season review** after the final race (Abu Dhabi, 6 Dec 2026).
+- **Championship predictions from round 1 of 2027**, when the title races start open (in 2026 the feature arrived after both titles were decided).
 
 ---
 
@@ -92,11 +92,12 @@ Red Bull's win rate fell from 95.5% in 2023 to 37.5% in 2024, a ~60 percentage p
 | 2023   | 0.584 | 439 |
 | 2024   | 0.732 | 479 |
 | 2025   | 0.651 | 479 |
-| 2026*  | 0.640 | 352 |
+| 2026   | 0.603 | 506 |
 
-\*2026 season in progress (rounds 1–16), new regulations.
 
 Grid → finish correlation rose steadily through the 2022 regulation cycle as cars converged, peaking in 2024. The 2025 figure broke the trend: qualifying became *less* predictive of race outcomes than in 2024. The likely driver is increased mid-season car development volatility ahead of the 2026 regulation reset, though small-sample noise can't be ruled out.
+
+In 2026, the first season of the new regulations, it fell again to 0.603, below both 2024 and 2025.
 
 **Implication for modelling**: a model cannot assume grid-to-finish stationarity across seasons. This is why the 2025 holdout matters: it's the cleanest possible test of whether features generalise across regimes, not just within a single trend.
 

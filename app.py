@@ -990,7 +990,7 @@ st.markdown('<div class="f1-section-title">PREDICTIONS</div>', unsafe_allow_html
 st.caption(
     "Win · Podium: how often each driver won or finished top 3 across 10,000 simulated "
     "versions of this race, using the model's own past errors. Checked on 2025–26: "
-    "drivers given ~40% won 44% of the time."
+    "drivers given ~40% won 43% of the time."
 )
 if not upcoming:
     st.markdown(

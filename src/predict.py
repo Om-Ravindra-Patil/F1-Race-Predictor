@@ -30,7 +30,7 @@ FEATURES_FILE = DATA_PROCESSED / "features.csv"
 N_SIMULATIONS = 10_000
 # Resampled training errors are scaled by this before simulating. Unscaled, the chances
 # were too flat (favourites won more often than predicted). 0.5 was chosen on 2024
-# alone and checked on 2025-26: drivers given ~40% won 44% of the time, ~21% won 19%,
+# alone and checked on 2025-26: drivers given ~40% won 43% of the time, ~21% won 17%,
 # and win Brier improved from 0.032 to 0.029 (notebooks/08_win_probability_calibration).
 NOISE_SCALE = 0.5
 
